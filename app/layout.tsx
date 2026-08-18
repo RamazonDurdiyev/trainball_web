@@ -50,7 +50,6 @@ export const metadata: Metadata = {
     description:
       "Turn every training into a step forward. Structured football programs and a skill radar that grows as you train.",
   },
-  icons: { icon: "../public/trainball-logo.png" },
 };
 
 export const viewport: Viewport = {
