@@ -494,7 +494,7 @@ const uz: Dict = {
   hero: {
     badge: "Superkuch uchun tizimli sport platformasi",
     titleLead: "Mashq qil, reyting yig'",
-    titleHighlight: "klubga ilashin.",
+    titleHighlight: "klubga ilashing.",
     subtitle:
       "TrainBall futbol mashg'ulotini o'lchanadigan natijaga aylantiradi. AI mahoratingizni tahlil qiladi, rejangizni tuzadi, XP reytingi esa professional klublar eshigini ochadi — har bir mashg'ulot bilan.",
     trust: ["Bepul boshlang", "AI asosida", "iOS va Android"],
